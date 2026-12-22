@@ -37,3 +37,14 @@ html[data-theme="dark"] ::selection{color:#10141b}
 @media(max-width:920px){.nav{gap:8px}.nav>.language{margin-right:0}.theme-toggle{width:34px;height:34px;flex-basis:34px}html[data-theme="dark"] .nav-links{background:#161e28}}
 @media(max-width:350px){.nav{gap:5px}.brand-role{font-size:9px}.theme-toggle{width:30px;flex-basis:30px;height:32px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Contact links */
+.contact-intro{margin-top:12px;max-width:650px}
+.contact-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.contact-link{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:21px 18px;box-shadow:0 3px 14px #17232e06}
+.contact-link>div{min-width:0}
+.contact-link strong{display:block;font-size:17px;line-height:1.4}
+.contact-link div span{display:block;margin-top:5px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.contact-link:hover{border-color:var(--accent)}
+.contact-arrow{color:var(--accent);font-size:21px;flex-shrink:0}
+@media(max-width:780px){.contact-links{grid-template-columns:1fr}.contact-link{padding:18px}}
