@@ -5,6 +5,9 @@
   const buttons = document.querySelectorAll("[data-lang]");
   const nav = document.getElementById("navigation");
   const menu = document.querySelector(".menu-toggle");
+  const themeToggle = document.querySelector(".theme-toggle");
+  const themeIcon = themeToggle.querySelector(".theme-icon");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
   const meta = document.querySelector('meta[name="description"]');
   const originalDescription = meta.content;
   elements.forEach(el => { el.dataset.tr = el.textContent; });
@@ -15,9 +18,30 @@
     menu.setAttribute("aria-expanded", "false");
   }
 
+  // Theme starts light on every fresh page load; no persistent theme preference.
+  function updateThemeControl() {
+    const dark = document.documentElement.dataset.theme === "dark";
+    const en = document.documentElement.lang === "en";
+    const label = dark
+      ? (en ? "Switch to light mode" : "Açık moda geç")
+      : (en ? "Switch to dark mode" : "Koyu moda geç");
+    themeToggle.setAttribute("aria-pressed", String(dark));
+    themeToggle.setAttribute("aria-label", label);
+    themeToggle.title = label;
+    themeIcon.textContent = dark ? "☀" : "☾";
+    themeMeta.content = dark ? "#10141b" : "#F5F7FA";
+  }
+
+  themeToggle.addEventListener("click", () => {
+    document.documentElement.dataset.theme =
+      document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    updateThemeControl();
+  });
+
   function setLanguage(lang) {
     if (lang !== "tr" && lang !== "en") lang = "tr";
     document.documentElement.lang = lang;
+    updateThemeControl();
     elements.forEach(el => { el.textContent = el.dataset[lang]; });
     labeled.forEach(el => { el.setAttribute("aria-label", el.dataset[lang + "Label"]); });
     buttons.forEach(btn => {
@@ -40,7 +64,7 @@
       menu.focus();
     }
   });
-  window.matchMedia("(min-width: 781px)").addEventListener("change", event => {
+  window.matchMedia("(min-width: 921px)").addEventListener("change", event => {
     if (event.matches) closeMenu();
   });
   let initial = "tr";
