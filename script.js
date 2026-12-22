@@ -10,6 +10,10 @@
   const themeMeta = document.querySelector('meta[name="theme-color"]');
   const meta = document.querySelector('meta[name="description"]');
   const originalDescription = meta.content;
+  const titleElement = document.querySelector("title");
+  const originalTitle = document.title;
+  const englishTitle = titleElement.dataset.pageTitleEn || "Samet Arslan | Engineering Portfolio";
+  const englishDescription = meta.dataset.descriptionEn || "Samet Arslan — Electrical and Electronics Engineering student. PCB design, embedded systems and electronics hardware projects.";
   elements.forEach(el => { el.dataset.tr = el.textContent; });
   labeled.forEach(el => { el.dataset.trLabel = el.getAttribute("aria-label"); });
 
@@ -47,8 +51,8 @@
     buttons.forEach(btn => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
     });
-    document.title = lang === "tr" ? "Samet Arslan | Mühendislik Portföyü" : "Samet Arslan | Engineering Portfolio";
-    meta.content = lang === "tr" ? originalDescription : "Samet Arslan — Electrical and Electronics Engineering student. PCB design, embedded systems and electronics hardware projects.";
+    document.title = lang === "tr" ? originalTitle : englishTitle;
+    meta.content = lang === "tr" ? originalDescription : englishDescription;
     try { localStorage.setItem("portfolio-language", lang); } catch (_) { /* Storage unavailable. */ }
   }
 
@@ -67,6 +71,17 @@
   window.matchMedia("(min-width: 1081px)").addEventListener("change", event => {
     if (event.matches) closeMenu();
   });
+  const filterButtons = Array.from(document.querySelectorAll("[data-project-filter]"));
+  const projectGroups = Array.from(document.querySelectorAll("[data-project-group]"));
+  if (filterButtons.length && projectGroups.length) {
+    function showGroup(key) {
+      filterButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.projectFilter === key)));
+      projectGroups.forEach(group => { group.hidden = group.dataset.projectGroup !== key; });
+    }
+    filterButtons.forEach(button => button.addEventListener("click", () => showGroup(button.dataset.projectFilter)));
+    showGroup(filterButtons[0].dataset.projectFilter);
+    document.documentElement.classList.add("projects-enhanced");
+  }
   let initial = "tr";
   try { initial = localStorage.getItem("portfolio-language") || "tr"; } catch (_) { /* Use Turkish. */ }
   setLanguage(initial);
