@@ -82,6 +82,50 @@
     showGroup(filterButtons[0].dataset.projectFilter);
     document.documentElement.classList.add("projects-enhanced");
   }
+  // Match navigation links to sections as the visitor scrolls.
+  function installSectionTracking(links) {
+    const pairs = Array.from(links).map(link => {
+      const href = link.getAttribute("href");
+      return { link, target: href && href.startsWith("#") ? document.getElementById(href.slice(1)) : null };
+    }).filter(pair => pair.target);
+    if (!pairs.length) return;
+    let queued = false;
+    let active = null;
+    function select(pair) {
+      if (active === pair) return;
+      active = pair;
+      pairs.forEach(item => {
+        if (item === pair) item.link.setAttribute("aria-current", "location");
+        else item.link.removeAttribute("aria-current");
+      });
+    }
+    function update() {
+      queued = false;
+      const offset = (document.querySelector(".site-header")?.getBoundingClientRect().height || 76) + 28;
+      let current = pairs[0];
+      for (const pair of pairs) {
+        if (pair.target.getBoundingClientRect().top <= offset) current = pair;
+      }
+      const pageHeight = document.documentElement.scrollHeight;
+      if (pageHeight > window.innerHeight + 20 && window.scrollY + window.innerHeight >= pageHeight - 4) {
+        current = pairs[pairs.length - 1];
+      }
+      select(current);
+    }
+    function scheduleUpdate() {
+      if (!queued) {
+        queued = true;
+        window.requestAnimationFrame(update);
+      }
+    }
+    pairs.forEach(pair => pair.link.addEventListener("click", () => select(pair)));
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate);
+    window.addEventListener("load", scheduleUpdate);
+    scheduleUpdate();
+  }
+  installSectionTracking(nav.querySelectorAll('a[href^="#"]'));
+  installSectionTracking(document.querySelectorAll('.project-toc a[href^="#"]'));
   let initial = "tr";
   try { initial = localStorage.getItem("portfolio-language") || "tr"; } catch (_) { /* Use Turkish. */ }
   setLanguage(initial);
