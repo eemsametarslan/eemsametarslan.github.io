@@ -64,7 +64,7 @@
       menu.focus();
     }
   });
-  window.matchMedia("(min-width: 921px)").addEventListener("change", event => {
+  window.matchMedia("(min-width: 1081px)").addEventListener("change", event => {
     if (event.matches) closeMenu();
   });
   let initial = "tr";
