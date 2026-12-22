@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10141b">
+  <meta name="theme-color" content="#F5F7FA">
   <meta name="description" content="Samet Arslan — Elektrik-elektronik mühendisliği öğrencisi. PCB tasarımı, gömülü sistemler ve elektronik donanım projeleri.">
   <title>Samet Arslan | Mühendislik Portföyü</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-en="Skip to content">İçeriğe geç</a>
 <header class="site-header">
   <nav class="shell nav" aria-label="Ana gezinme" data-en-label="Main navigation">
-    <a class="brand" href="#home" aria-label="Samet Arslan"><span class="brand-mark">SA<span>.</span></span><span class="brand-name">Samet Arslan</span></a>
+    <a class="brand" href="#home" aria-label="Samet Arslan"><span class="brand-name">Samet Arslan</span><span class="brand-role" data-en="Electrical &amp; Electronics Engineering Student">Elektrik-Elektronik Mühendisliği Öğrencisi</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" data-en-label="Toggle navigation" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
     <div class="nav-links" id="navigation">
       <a href="#about" data-en="About">Hakkımda</a>
@@ -29,29 +29,20 @@
 </header>
 <main id="main">
   <section class="hero shell" id="home">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="signal-dot"></span><span data-en="Electrical & Electronics Engineering Student">Elektrik-Elektronik Mühendisliği Öğrencisi</span></p>
-      <h1>Samet<br>Arslan<span class="accent">.</span></h1>
-      <p class="hero-lead" data-en="Exploring electronics through hardware design, circuit simulation and embedded systems.">Donanım tasarımı, devre simülasyonu ve gömülü sistemler üzerine çalışıyorum.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects"><span data-en="Explore projects">Projelerimi incele</span><span aria-hidden="true">↘</span></a>
-        <a class="btn secondary" href="https://github.com/eemsametarslan" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-      </div>
+    <div class="hero-copy" id="about">
+      <p class="eyebrow" data-en="Personal engineering portfolio">Kişisel mühendislik portföyü</p>
+      <h1 data-en="About me">Hakkımda</h1>
+      <p class="hero-lead" data-en="I am an Electrical and Electronics Engineering student interested in electronic hardware design, embedded systems and power electronics.">Elektrik-Elektronik Mühendisliği öğrencisiyim. Elektronik donanım tasarımı, gömülü sistemler ve güç elektroniği üzerine çalışıyorum.</p>
+      <p class="intro" data-en="My work focuses on translating theory into practical circuits: selecting components, designing schematics and PCBs, simulating circuits and planning physical validation.">Teorik bilgileri uygulanabilir devrelere dönüştürmeye; bileşen seçimi, şematik ve PCB tasarımı, devre simülasyonu ve fiziksel doğrulama süreçlerine odaklanıyorum.</p>
+      <p class="intro" data-en="This portfolio documents my model satellite work and individual electronics projects, including design decisions and test results as they become available.">Bu portföyde model uydu çalışmalarımı ve bireysel elektronik projelerimi, tasarım kararları ve hazır oldukça test sonuçlarıyla birlikte belgeliyorum.</p>
+      <div class="actions"><a class="btn primary" href="#projects" data-en="Explore projects">Projelerimi incele</a><a class="btn secondary" href="https://github.com/eemsametarslan" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </div>
     <aside class="focus" aria-label="Çalışma alanları" data-en-label="Areas of focus">
-      <div class="focus-top"><span class="focus-indicator" aria-hidden="true"></span><span data-en="Areas of focus">Çalışma alanları</span></div>
-      <div class="focus-row"><span class="focus-symbol" aria-hidden="true">▦</span><div><strong data-en="PCB design">PCB tasarımı</strong><p>EasyEDA · 2-layer PCB</p></div></div>
-      <div class="focus-row"><span class="focus-symbol" aria-hidden="true">∿</span><div><strong data-en="Analog & power electronics">Analog ve güç elektroniği</strong><p>LTspice · Proteus</p></div></div>
-      <div class="focus-row"><span class="focus-symbol" aria-hidden="true">⌁</span><div><strong data-en="Embedded systems">Gömülü sistemler</strong><p>Teensy · PIC · LoRa</p></div></div>
+      <h2 data-en="Areas of focus">Çalışma alanları</h2>
+      <div class="focus-row"><span class="focus-symbol" aria-hidden="true">▦</span><div><strong data-en="PCB &amp; hardware design">PCB ve donanım tasarımı</strong><p data-en="Schematics, component selection, footprints and two-layer PCB layout.">Şematik, bileşen seçimi, footprint ve iki katmanlı PCB yerleşimi.</p><small>EasyEDA</small></div></div>
+      <div class="focus-row"><span class="focus-symbol" aria-hidden="true">∿</span><div><strong data-en="Analog &amp; power electronics">Analog ve güç elektroniği</strong><p data-en="Amplifiers, oscillators, voltage regulation, filtering and circuit simulation.">Yükselteçler, osilatörler, gerilim regülasyonu, filtreleme ve devre simülasyonu.</p><small>LTspice · Proteus</small></div></div>
+      <div class="focus-row"><span class="focus-symbol" aria-hidden="true">⌁</span><div><strong data-en="Embedded systems &amp; communication">Gömülü sistemler ve haberleşme</strong><p data-en="Microcontrollers, sensor integration, serial interfaces and wireless telemetry.">Mikrodenetleyiciler, sensör entegrasyonu, seri arayüzler ve kablosuz telemetri.</p><small>Teensy · PIC · LoRa</small></div></div>
     </aside>
-  </section>
-
-  <section class="section shell about" id="about">
-    <div class="section-heading"><p class="eyebrow" data-en="Profile">Profil</p><h2 data-en="About me">Hakkımda</h2></div>
-    <div class="about-copy">
-      <p data-en="I am an Electrical and Electronics Engineering student interested in the hardware side of embedded systems, analog electronics and PCB design.">Elektrik-Elektronik Mühendisliği öğrencisiyim. Gömülü sistemlerin donanım tarafı, analog elektronik ve PCB tasarımıyla ilgileniyorum.</p>
-      <p data-en="My goal is to turn theoretical knowledge into practical designs, document engineering decisions, and validate my work through simulation and physical testing.">Amacım teorik bilgileri uygulanabilir tasarımlara dönüştürmek, mühendislik kararlarını belgelemek ve çalışmalarımı simülasyon ile fiziksel testlerle doğrulamak.</p>
-    </div>
   </section>
 
   <section class="section shell" id="projects">

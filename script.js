@@ -40,7 +40,7 @@
       menu.focus();
     }
   });
-  window.matchMedia("(min-width: 681px)").addEventListener("change", event => {
+  window.matchMedia("(min-width: 781px)").addEventListener("change", event => {
     if (event.matches) closeMenu();
   });
   let initial = "tr";
