@@ -1,0 +1,23 @@
+{
+  "points": 4872387,
+  "variables": 23,
+  "window_start_s": 0.01,
+  "window_end_s": 0.015,
+  "output_avg_V": 4.93159603761836,
+  "output_min_V": 4.930009365081787,
+  "output_max_steady_V": 4.932940483093262,
+  "output_pp_V": 0.0029311180114746094,
+  "output_max_all_V": 4.9391584396362305,
+  "iL_min_A": 0.7412993907928467,
+  "iL_max_A": 1.2341246604919434,
+  "iL_avg_A": 0.9863632410553309,
+  "iL_rms_A": 0.9964742370458506,
+  "pin_W": 5.935153929555608,
+  "pout_W": 4.864128094401455,
+  "efficiency_pct": 81.95453988445509,
+  "loss_W": 1.0710258351541535,
+  "inductor_Rser_loss_W": 0.99296090509611,
+  "source_current_A": 0.3709471205972255,
+  "switch_frequency_Hz_median": 346396.9783082893,
+  "startup_99pct_ms": 5.029714720887032
+}

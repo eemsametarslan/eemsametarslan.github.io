@@ -1,0 +1,39 @@
+LTspice 26.0.1 for Windows
+Circuit: Draft1.net
+Start Time: Sat Dec 26 01:23:24 2026
+Options:method=gear reltol=0.003
+TPS54308_TRANS.LIB(748): Note: The caret character means exponentiation in this context. If you wish to silence this warning, use the "**" operator instead or add ".OPTIONS NO_CARET_WARNING" to your netlist.
+EXOR P 0 VALUE={IF(V(YTD) > 0.5 ^ V(IN) > .5, 1, 0)}
+                                ^
+TPS54308_TRANS.LIB(748): Note: The caret character means exponentiation in this context. If you wish to silence this warning, use the "**" operator instead or add ".OPTIONS NO_CARET_WARNING" to your netlist.
+EXOR P 0 VALUE={IF(V(YTD) > 0.5 ^ V(IN) > .5, 1, 0)}
+                                ^
+TPS54308_TRANS.LIB(748): Note: The caret character means exponentiation in this context. If you wish to silence this warning, use the "**" operator instead or add ".OPTIONS NO_CARET_WARNING" to your netlist.
+EXOR P 0 VALUE={IF(V(YTD) > 0.5 ^ V(IN) > .5, 1, 0)}
+                                ^
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.003
+d_d: Emission coefficient, N=1e-05, too small, this might lead to numerical problems.
+d_dtmin: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+Changing Tseed to 1e-11
+Changing Tseed to 1e-13
+Changing Tseed to 1e-10
+Changing Tseed to 1e-14
+Changing Tseed to 1e-09
+Changing Tseed to 1e-15
+Changing Tseed to 1e-08
+Changing Tseed to 1e-16
+Total elapsed time: 420.662 seconds.
+
+Files loaded:
+Draft1.net
+TPS54308_TRANS.LIB
+
+vout_avg: AVG(V(n002) )=4.93159603762 FROM 0.01 TO 0.015
+vout_ripple: PP(V(n002) )=0.00293111801147 FROM 0.01 TO 0.015
+vout_max: MAX(V(n002))=4.93915843964 FROM 0 TO 0.015
