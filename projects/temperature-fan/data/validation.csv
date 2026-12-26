@@ -1,0 +1,5 @@
+﻿setup,supply_V,NTC_nominal_ohm,temperature_c,observation,evidence,scope
+Proteus,12,10000,30,"Motor display 0.00 kRPM; green LED on, red LED off",sim-normal.webp; original video 48s,visual observation only; not threshold calibration
+Proteus,12,10000,33,"Motor rotating; red LED on, green LED off",sim-alarm.webp; original video 92s,potentiometer adjusted; not exact turn-on temperature
+Physical prototype,9,20000,,Function operates successfully (author report),physical-board.webp,No calibrated threshold or current recorded
+Physical prototype,12,20000,,Function operates successfully (author report),physical-board.webp,No calibrated threshold or current recorded

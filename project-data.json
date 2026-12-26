@@ -305,46 +305,19 @@
         "en": "Temperature-Controlled Fan & Alarm Circuit"
       },
       "description": {
-        "tr": "Sıcaklığa bağlı fan kontrolü ve alarm mekanizması için analog devre tasarımı.",
-        "en": "Analog circuit design for temperature-based fan control and alarm operation."
+        "tr": "NTC, LM358 ve MOSFET ile ayarlanabilir analog sıcaklık eşiği; Proteus simülasyonu ve çalışan fiziksel prototip.",
+        "en": "Adjustable analog temperature threshold with NTC, LM358 and MOSFET; Proteus simulation and a functional physical prototype."
       },
       "page_title": {
         "tr": "Sıcaklık Kontrollü Fan ve Alarm Devresi",
         "en": "Temperature-Controlled Fan & Alarm Circuit"
       },
       "status": {
-        "tr": "Tasarım ve simülasyon",
-        "en": "Design & simulation",
-        "key": "simulation"
+        "tr": "Prototip",
+        "en": "Prototype",
+        "key": "prototype"
       },
-      "sections": [
-        {
-          "id": "scope",
-          "title": {
-            "tr": "Çalışmanın kapsamı",
-            "en": "Scope of work"
-          },
-          "paragraphs": [
-            {
-              "tr": "Ayarlanabilir sıcaklık eşiği, karşılaştırıcı devresi, gösterge LED’leri ve anahtarlama devresi.",
-              "en": "Adjustable temperature threshold, comparator circuit, indicator LEDs and switching circuit."
-            }
-          ]
-        },
-        {
-          "id": "documentation",
-          "title": {
-            "tr": "Teknik dokümantasyon",
-            "en": "Technical documentation"
-          },
-          "paragraphs": [
-            {
-              "tr": "Ayrıntılı tasarım, devre şemaları, hesaplamalar ve mevcut simülasyon veya test sonuçları burada belgelenecek.",
-              "en": "Detailed design, diagrams, calculations and available simulation or test results will be documented here."
-            }
-          ]
-        }
-      ]
+      "sections": []
     },
     {
       "id": "regulator-5v",

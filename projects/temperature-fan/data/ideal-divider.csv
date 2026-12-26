@@ -1,0 +1,405 @@
+temperature_c,R25_ohm,beta_assumed_K,supply_V,R_ntc_ohm,V_divider_without_feedback_V,classification
+0,10000,3900,9,33108.5084,0.995095,theoretical; Proteus beta
+0,10000,3900,12,33108.5084,1.326793,theoretical; Proteus beta
+1,10000,3900,9,31428.3326,1.036045,theoretical; Proteus beta
+1,10000,3900,12,31428.3326,1.381394,theoretical; Proteus beta
+2,10000,3900,9,29844.7176,1.077852,theoretical; Proteus beta
+2,10000,3900,12,29844.7176,1.437136,theoretical; Proteus beta
+3,10000,3900,9,28351.5122,1.120485,theoretical; Proteus beta
+3,10000,3900,12,28351.5122,1.49398,theoretical; Proteus beta
+4,10000,3900,9,26942.9932,1.163911,theoretical; Proteus beta
+4,10000,3900,12,26942.9932,1.551881,theoretical; Proteus beta
+5,10000,3900,9,25613.8334,1.208094,theoretical; Proteus beta
+5,10000,3900,12,25613.8334,1.610792,theoretical; Proteus beta
+6,10000,3900,9,24359.0718,1.252997,theoretical; Proteus beta
+6,10000,3900,12,24359.0718,1.670662,theoretical; Proteus beta
+7,10000,3900,9,23174.0864,1.298578,theoretical; Proteus beta
+7,10000,3900,12,23174.0864,1.731438,theoretical; Proteus beta
+8,10000,3900,9,22054.5689,1.344797,theoretical; Proteus beta
+8,10000,3900,12,22054.5689,1.793062,theoretical; Proteus beta
+9,10000,3900,9,20996.5024,1.391607,theoretical; Proteus beta
+9,10000,3900,12,20996.5024,1.855477,theoretical; Proteus beta
+10,10000,3900,9,19996.1393,1.438964,theoretical; Proteus beta
+10,10000,3900,12,19996.1393,1.918619,theoretical; Proteus beta
+11,10000,3900,9,19049.9822,1.48682,theoretical; Proteus beta
+11,10000,3900,12,19049.9822,1.982427,theoretical; Proteus beta
+12,10000,3900,9,18154.7657,1.535125,theoretical; Proteus beta
+12,10000,3900,12,18154.7657,2.046833,theoretical; Proteus beta
+13,10000,3900,9,17307.4396,1.583828,theoretical; Proteus beta
+13,10000,3900,12,17307.4396,2.111771,theoretical; Proteus beta
+14,10000,3900,9,16505.154,1.63288,theoretical; Proteus beta
+14,10000,3900,12,16505.154,2.177173,theoretical; Proteus beta
+15,10000,3900,9,15745.2445,1.682227,theoretical; Proteus beta
+15,10000,3900,12,15745.2445,2.242969,theoretical; Proteus beta
+16,10000,3900,9,15025.2196,1.731817,theoretical; Proteus beta
+16,10000,3900,12,15025.2196,2.309089,theoretical; Proteus beta
+17,10000,3900,9,14342.748,1.781597,theoretical; Proteus beta
+17,10000,3900,12,14342.748,2.375462,theoretical; Proteus beta
+18,10000,3900,9,13695.6482,1.831514,theoretical; Proteus beta
+18,10000,3900,12,13695.6482,2.442018,theoretical; Proteus beta
+19,10000,3900,9,13081.8773,1.881515,theoretical; Proteus beta
+19,10000,3900,12,13081.8773,2.508687,theoretical; Proteus beta
+20,10000,3900,9,12499.5219,1.931549,theoretical; Proteus beta
+20,10000,3900,12,12499.5219,2.575399,theoretical; Proteus beta
+21,10000,3900,9,11946.7892,1.981563,theoretical; Proteus beta
+21,10000,3900,12,11946.7892,2.642084,theoretical; Proteus beta
+22,10000,3900,9,11421.9985,2.031505,theoretical; Proteus beta
+22,10000,3900,12,11421.9985,2.708674,theoretical; Proteus beta
+23,10000,3900,9,10923.5739,2.081327,theoretical; Proteus beta
+23,10000,3900,12,10923.5739,2.775102,theoretical; Proteus beta
+24,10000,3900,9,10450.0368,2.130978,theoretical; Proteus beta
+24,10000,3900,12,10450.0368,2.841305,theoretical; Proteus beta
+25,10000,3900,9,10000.0,2.180412,theoretical; Proteus beta
+25,10000,3900,12,10000.0,2.907216,theoretical; Proteus beta
+26,10000,3900,9,9572.161,2.229583,theoretical; Proteus beta
+26,10000,3900,12,9572.161,2.972777,theoretical; Proteus beta
+27,10000,3900,9,9165.2966,2.278445,theoretical; Proteus beta
+27,10000,3900,12,9165.2966,3.037926,theoretical; Proteus beta
+28,10000,3900,9,8778.2578,2.326956,theoretical; Proteus beta
+28,10000,3900,12,8778.2578,3.102608,theoretical; Proteus beta
+29,10000,3900,9,8409.9647,2.375075,theoretical; Proteus beta
+29,10000,3900,12,8409.9647,3.166767,theoretical; Proteus beta
+30,10000,3900,9,8059.402,2.422763,theoretical; Proteus beta
+30,10000,3900,12,8059.402,3.230351,theoretical; Proteus beta
+31,10000,3900,9,7725.6149,2.469984,theoretical; Proteus beta
+31,10000,3900,12,7725.6149,3.293312,theoretical; Proteus beta
+32,10000,3900,9,7407.7052,2.516703,theoretical; Proteus beta
+32,10000,3900,12,7407.7052,3.355604,theoretical; Proteus beta
+33,10000,3900,9,7104.8276,2.562887,theoretical; Proteus beta
+33,10000,3900,12,7104.8276,3.417182,theoretical; Proteus beta
+34,10000,3900,9,6816.1863,2.608505,theoretical; Proteus beta
+34,10000,3900,12,6816.1863,3.478006,theoretical; Proteus beta
+35,10000,3900,9,6541.0319,2.65353,theoretical; Proteus beta
+35,10000,3900,12,6541.0319,3.538039,theoretical; Proteus beta
+36,10000,3900,9,6278.6584,2.697935,theoretical; Proteus beta
+36,10000,3900,12,6278.6584,3.597247,theoretical; Proteus beta
+37,10000,3900,9,6028.4004,2.741697,theoretical; Proteus beta
+37,10000,3900,12,6028.4004,3.655596,theoretical; Proteus beta
+38,10000,3900,9,5789.6307,2.784794,theoretical; Proteus beta
+38,10000,3900,12,5789.6307,3.713059,theoretical; Proteus beta
+39,10000,3900,9,5561.7581,2.827208,theoretical; Proteus beta
+39,10000,3900,12,5561.7581,3.76961,theoretical; Proteus beta
+40,10000,3900,9,5344.2247,2.86892,theoretical; Proteus beta
+40,10000,3900,12,5344.2247,3.825227,theoretical; Proteus beta
+41,10000,3900,9,5136.504,2.909916,theoretical; Proteus beta
+41,10000,3900,12,5136.504,3.879887,theoretical; Proteus beta
+42,10000,3900,9,4938.0993,2.950182,theoretical; Proteus beta
+42,10000,3900,12,4938.0993,3.933576,theoretical; Proteus beta
+43,10000,3900,9,4748.5414,2.989707,theoretical; Proteus beta
+43,10000,3900,12,4748.5414,3.986277,theoretical; Proteus beta
+44,10000,3900,9,4567.3873,3.028483,theoretical; Proteus beta
+44,10000,3900,12,4567.3873,4.037978,theoretical; Proteus beta
+45,10000,3900,9,4394.2185,3.066502,theoretical; Proteus beta
+45,10000,3900,12,4394.2185,4.088669,theoretical; Proteus beta
+46,10000,3900,9,4228.6393,3.103758,theoretical; Proteus beta
+46,10000,3900,12,4228.6393,4.138344,theoretical; Proteus beta
+47,10000,3900,9,4070.2759,3.140247,theoretical; Proteus beta
+47,10000,3900,12,4070.2759,4.186997,theoretical; Proteus beta
+48,10000,3900,9,3918.7746,3.175968,theoretical; Proteus beta
+48,10000,3900,12,3918.7746,4.234624,theoretical; Proteus beta
+49,10000,3900,9,3773.801,3.210918,theoretical; Proteus beta
+49,10000,3900,12,3773.801,4.281225,theoretical; Proteus beta
+50,10000,3900,9,3635.0387,3.2451,theoretical; Proteus beta
+50,10000,3900,12,3635.0387,4.3268,theoretical; Proteus beta
+51,10000,3900,9,3502.188,3.278514,theoretical; Proteus beta
+51,10000,3900,12,3502.188,4.371352,theoretical; Proteus beta
+52,10000,3900,9,3374.9655,3.311164,theoretical; Proteus beta
+52,10000,3900,12,3374.9655,4.414885,theoretical; Proteus beta
+53,10000,3900,9,3253.1026,3.343054,theoretical; Proteus beta
+53,10000,3900,12,3253.1026,4.457405,theoretical; Proteus beta
+54,10000,3900,9,3136.3449,3.374189,theoretical; Proteus beta
+54,10000,3900,12,3136.3449,4.498919,theoretical; Proteus beta
+55,10000,3900,9,3024.4516,3.404577,theoretical; Proteus beta
+55,10000,3900,12,3024.4516,4.539436,theoretical; Proteus beta
+56,10000,3900,9,2917.194,3.434224,theoretical; Proteus beta
+56,10000,3900,12,2917.194,4.578965,theoretical; Proteus beta
+57,10000,3900,9,2814.3557,3.463138,theoretical; Proteus beta
+57,10000,3900,12,2814.3557,4.617517,theoretical; Proteus beta
+58,10000,3900,9,2715.7313,3.491329,theoretical; Proteus beta
+58,10000,3900,12,2715.7313,4.655105,theoretical; Proteus beta
+59,10000,3900,9,2621.1259,3.518805,theoretical; Proteus beta
+59,10000,3900,12,2621.1259,4.69174,theoretical; Proteus beta
+60,10000,3900,9,2530.3548,3.545578,theoretical; Proteus beta
+60,10000,3900,12,2530.3548,4.727437,theoretical; Proteus beta
+61,10000,3900,9,2443.2425,3.571657,theoretical; Proteus beta
+61,10000,3900,12,2443.2425,4.762209,theoretical; Proteus beta
+62,10000,3900,9,2359.6225,3.597054,theoretical; Proteus beta
+62,10000,3900,12,2359.6225,4.796072,theoretical; Proteus beta
+63,10000,3900,9,2279.3365,3.621781,theoretical; Proteus beta
+63,10000,3900,12,2279.3365,4.829041,theoretical; Proteus beta
+64,10000,3900,9,2202.2345,3.645849,theoretical; Proteus beta
+64,10000,3900,12,2202.2345,4.861133,theoretical; Proteus beta
+65,10000,3900,9,2128.1737,3.669272,theoretical; Proteus beta
+65,10000,3900,12,2128.1737,4.892362,theoretical; Proteus beta
+66,10000,3900,9,2057.0184,3.69206,theoretical; Proteus beta
+66,10000,3900,12,2057.0184,4.922747,theoretical; Proteus beta
+67,10000,3900,9,1988.6398,3.714228,theoretical; Proteus beta
+67,10000,3900,12,1988.6398,4.952303,theoretical; Proteus beta
+68,10000,3900,9,1922.9153,3.735787,theoretical; Proteus beta
+68,10000,3900,12,1922.9153,4.981049,theoretical; Proteus beta
+69,10000,3900,9,1859.7283,3.756751,theoretical; Proteus beta
+69,10000,3900,12,1859.7283,5.009002,theoretical; Proteus beta
+70,10000,3900,9,1798.968,3.777134,theoretical; Proteus beta
+70,10000,3900,12,1798.968,5.036178,theoretical; Proteus beta
+71,10000,3900,9,1740.5287,3.796947,theoretical; Proteus beta
+71,10000,3900,12,1740.5287,5.062596,theoretical; Proteus beta
+72,10000,3900,9,1684.3101,3.816205,theoretical; Proteus beta
+72,10000,3900,12,1684.3101,5.088273,theoretical; Proteus beta
+73,10000,3900,9,1630.2165,3.83492,theoretical; Proteus beta
+73,10000,3900,12,1630.2165,5.113227,theoretical; Proteus beta
+74,10000,3900,9,1578.157,3.853106,theoretical; Proteus beta
+74,10000,3900,12,1578.157,5.137474,theoretical; Proteus beta
+75,10000,3900,9,1528.0449,3.870775,theoretical; Proteus beta
+75,10000,3900,12,1528.0449,5.161033,theoretical; Proteus beta
+76,10000,3900,9,1479.7975,3.88794,theoretical; Proteus beta
+76,10000,3900,12,1479.7975,5.18392,theoretical; Proteus beta
+77,10000,3900,9,1433.3361,3.904614,theoretical; Proteus beta
+77,10000,3900,12,1433.3361,5.206153,theoretical; Proteus beta
+78,10000,3900,9,1388.5858,3.92081,theoretical; Proteus beta
+78,10000,3900,12,1388.5858,5.227747,theoretical; Proteus beta
+79,10000,3900,9,1345.4749,3.936541,theoretical; Proteus beta
+79,10000,3900,12,1345.4749,5.248721,theoretical; Proteus beta
+80,10000,3900,9,1303.9354,3.951818,theoretical; Proteus beta
+80,10000,3900,12,1303.9354,5.26909,theoretical; Proteus beta
+81,10000,3900,9,1263.9022,3.966653,theoretical; Proteus beta
+81,10000,3900,12,1263.9022,5.288871,theoretical; Proteus beta
+82,10000,3900,9,1225.3132,3.981059,theoretical; Proteus beta
+82,10000,3900,12,1225.3132,5.308079,theoretical; Proteus beta
+83,10000,3900,9,1188.1093,3.995048,theoretical; Proteus beta
+83,10000,3900,12,1188.1093,5.32673,theoretical; Proteus beta
+84,10000,3900,9,1152.2339,4.00863,theoretical; Proteus beta
+84,10000,3900,12,1152.2339,5.34484,theoretical; Proteus beta
+85,10000,3900,9,1117.6332,4.021817,theoretical; Proteus beta
+85,10000,3900,12,1117.6332,5.362423,theoretical; Proteus beta
+86,10000,3900,9,1084.2555,4.034621,theoretical; Proteus beta
+86,10000,3900,12,1084.2555,5.379495,theoretical; Proteus beta
+87,10000,3900,9,1052.0518,4.047052,theoretical; Proteus beta
+87,10000,3900,12,1052.0518,5.39607,theoretical; Proteus beta
+88,10000,3900,9,1020.975,4.059121,theoretical; Proteus beta
+88,10000,3900,12,1020.975,5.412162,theoretical; Proteus beta
+89,10000,3900,9,990.9803,4.070838,theoretical; Proteus beta
+89,10000,3900,12,990.9803,5.427784,theoretical; Proteus beta
+90,10000,3900,9,962.0247,4.082214,theoretical; Proteus beta
+90,10000,3900,12,962.0247,5.442952,theoretical; Proteus beta
+91,10000,3900,9,934.0674,4.093258,theoretical; Proteus beta
+91,10000,3900,12,934.0674,5.457677,theoretical; Proteus beta
+92,10000,3900,9,907.069,4.10398,theoretical; Proteus beta
+92,10000,3900,12,907.069,5.471973,theoretical; Proteus beta
+93,10000,3900,9,880.9921,4.114389,theoretical; Proteus beta
+93,10000,3900,12,880.9921,5.485852,theoretical; Proteus beta
+94,10000,3900,9,855.8009,4.124495,theoretical; Proteus beta
+94,10000,3900,12,855.8009,5.499327,theoretical; Proteus beta
+95,10000,3900,9,831.461,4.134307,theoretical; Proteus beta
+95,10000,3900,12,831.461,5.512409,theoretical; Proteus beta
+96,10000,3900,9,807.9396,4.143833,theoretical; Proteus beta
+96,10000,3900,12,807.9396,5.525111,theoretical; Proteus beta
+97,10000,3900,9,785.2054,4.153083,theoretical; Proteus beta
+97,10000,3900,12,785.2054,5.537444,theoretical; Proteus beta
+98,10000,3900,9,763.2283,4.162063,theoretical; Proteus beta
+98,10000,3900,12,763.2283,5.549418,theoretical; Proteus beta
+99,10000,3900,9,741.9795,4.170783,theoretical; Proteus beta
+99,10000,3900,12,741.9795,5.561045,theoretical; Proteus beta
+100,10000,3900,9,721.4314,4.179251,theoretical; Proteus beta
+100,10000,3900,12,721.4314,5.572334,theoretical; Proteus beta
+0,20000,3900,9,66217.0168,0.559398,theoretical; physical beta unknown
+0,20000,3900,12,66217.0168,0.745864,theoretical; physical beta unknown
+1,20000,3900,9,62856.6653,0.585413,theoretical; physical beta unknown
+1,20000,3900,12,62856.6653,0.780551,theoretical; physical beta unknown
+2,20000,3900,9,59689.4352,0.61225,theoretical; physical beta unknown
+2,20000,3900,12,59689.4352,0.816333,theoretical; physical beta unknown
+3,20000,3900,9,56703.0243,0.63991,theoretical; physical beta unknown
+3,20000,3900,12,56703.0243,0.853214,theoretical; physical beta unknown
+4,20000,3900,9,53885.9864,0.668394,theoretical; physical beta unknown
+4,20000,3900,12,53885.9864,0.891193,theoretical; physical beta unknown
+5,20000,3900,9,51227.6669,0.697701,theoretical; physical beta unknown
+5,20000,3900,12,51227.6669,0.930268,theoretical; physical beta unknown
+6,20000,3900,9,48718.1437,0.727828,theoretical; physical beta unknown
+6,20000,3900,12,48718.1437,0.970437,theoretical; physical beta unknown
+7,20000,3900,9,46348.1727,0.758769,theoretical; physical beta unknown
+7,20000,3900,12,46348.1727,1.011692,theoretical; physical beta unknown
+8,20000,3900,9,44109.1379,0.790519,theoretical; physical beta unknown
+8,20000,3900,12,44109.1379,1.054026,theoretical; physical beta unknown
+9,20000,3900,9,41993.0049,0.823069,theoretical; physical beta unknown
+9,20000,3900,12,41993.0049,1.097426,theoretical; physical beta unknown
+10,20000,3900,9,39992.2787,0.856409,theoretical; physical beta unknown
+10,20000,3900,12,39992.2787,1.141879,theoretical; physical beta unknown
+11,20000,3900,9,38099.9644,0.890527,theoretical; physical beta unknown
+11,20000,3900,12,38099.9644,1.187369,theoretical; physical beta unknown
+12,20000,3900,9,36309.5313,0.925409,theoretical; physical beta unknown
+12,20000,3900,12,36309.5313,1.233878,theoretical; physical beta unknown
+13,20000,3900,9,34614.8792,0.961039,theoretical; physical beta unknown
+13,20000,3900,12,34614.8792,1.281385,theoretical; physical beta unknown
+14,20000,3900,9,33010.308,0.997399,theoretical; physical beta unknown
+14,20000,3900,12,33010.308,1.329865,theoretical; physical beta unknown
+15,20000,3900,9,31490.489,1.03447,theoretical; physical beta unknown
+15,20000,3900,12,31490.489,1.379294,theoretical; physical beta unknown
+16,20000,3900,9,30050.4391,1.072231,theoretical; physical beta unknown
+16,20000,3900,12,30050.4391,1.429642,theoretical; physical beta unknown
+17,20000,3900,9,28685.4961,1.110659,theoretical; physical beta unknown
+17,20000,3900,12,28685.4961,1.480879,theoretical; physical beta unknown
+18,20000,3900,9,27391.2964,1.149728,theoretical; physical beta unknown
+18,20000,3900,12,27391.2964,1.532971,theoretical; physical beta unknown
+19,20000,3900,9,26163.7546,1.189413,theoretical; physical beta unknown
+19,20000,3900,12,26163.7546,1.585884,theoretical; physical beta unknown
+20,20000,3900,9,24999.0439,1.229685,theoretical; physical beta unknown
+20,20000,3900,12,24999.0439,1.63958,theoretical; physical beta unknown
+21,20000,3900,9,23893.5784,1.270515,theoretical; physical beta unknown
+21,20000,3900,12,23893.5784,1.69402,theoretical; physical beta unknown
+22,20000,3900,9,22843.997,1.311872,theoretical; physical beta unknown
+22,20000,3900,12,22843.997,1.749163,theoretical; physical beta unknown
+23,20000,3900,9,21847.1477,1.353724,theoretical; physical beta unknown
+23,20000,3900,12,21847.1477,1.804965,theoretical; physical beta unknown
+24,20000,3900,9,20900.0736,1.396036,theoretical; physical beta unknown
+24,20000,3900,12,20900.0736,1.861382,theoretical; physical beta unknown
+25,20000,3900,9,20000.0,1.438776,theoretical; physical beta unknown
+25,20000,3900,12,20000.0,1.918367,theoretical; physical beta unknown
+26,20000,3900,9,19144.322,1.481906,theoretical; physical beta unknown
+26,20000,3900,12,19144.322,1.975875,theoretical; physical beta unknown
+27,20000,3900,9,18330.5933,1.525391,theoretical; physical beta unknown
+27,20000,3900,12,18330.5933,2.033855,theoretical; physical beta unknown
+28,20000,3900,9,17556.5157,1.569194,theoretical; physical beta unknown
+28,20000,3900,12,17556.5157,2.092259,theoretical; physical beta unknown
+29,20000,3900,9,16819.9294,1.613277,theoretical; physical beta unknown
+29,20000,3900,12,16819.9294,2.151036,theoretical; physical beta unknown
+30,20000,3900,9,16118.8039,1.657601,theoretical; physical beta unknown
+30,20000,3900,12,16118.8039,2.210135,theoretical; physical beta unknown
+31,20000,3900,9,15451.2298,1.702129,theoretical; physical beta unknown
+31,20000,3900,12,15451.2298,2.269505,theoretical; physical beta unknown
+32,20000,3900,9,14815.4104,1.746822,theoretical; physical beta unknown
+32,20000,3900,12,14815.4104,2.329095,theoretical; physical beta unknown
+33,20000,3900,9,14209.6553,1.79164,theoretical; physical beta unknown
+33,20000,3900,12,14209.6553,2.388853,theoretical; physical beta unknown
+34,20000,3900,9,13632.3727,1.836545,theoretical; physical beta unknown
+34,20000,3900,12,13632.3727,2.448727,theoretical; physical beta unknown
+35,20000,3900,9,13082.0638,1.8815,theoretical; physical beta unknown
+35,20000,3900,12,13082.0638,2.508666,theoretical; physical beta unknown
+36,20000,3900,9,12557.3167,1.926465,theoretical; physical beta unknown
+36,20000,3900,12,12557.3167,2.56862,theoretical; physical beta unknown
+37,20000,3900,9,12056.8007,1.971403,theoretical; physical beta unknown
+37,20000,3900,12,12056.8007,2.628537,theoretical; physical beta unknown
+38,20000,3900,9,11579.2615,2.016277,theoretical; physical beta unknown
+38,20000,3900,12,11579.2615,2.688369,theoretical; physical beta unknown
+39,20000,3900,9,11123.5163,2.06105,theoretical; physical beta unknown
+39,20000,3900,12,11123.5163,2.748067,theoretical; physical beta unknown
+40,20000,3900,9,10688.4494,2.105688,theoretical; physical beta unknown
+40,20000,3900,12,10688.4494,2.807584,theoretical; physical beta unknown
+41,20000,3900,9,10273.008,2.150154,theoretical; physical beta unknown
+41,20000,3900,12,10273.008,2.866872,theoretical; physical beta unknown
+42,20000,3900,9,9876.1985,2.194416,theoretical; physical beta unknown
+42,20000,3900,12,9876.1985,2.925888,theoretical; physical beta unknown
+43,20000,3900,9,9497.0828,2.238441,theoretical; physical beta unknown
+43,20000,3900,12,9497.0828,2.984588,theoretical; physical beta unknown
+44,20000,3900,9,9134.7746,2.282197,theoretical; physical beta unknown
+44,20000,3900,12,9134.7746,3.042929,theoretical; physical beta unknown
+45,20000,3900,9,8788.4369,2.325653,theoretical; physical beta unknown
+45,20000,3900,12,8788.4369,3.100871,theoretical; physical beta unknown
+46,20000,3900,9,8457.2786,2.368782,theoretical; physical beta unknown
+46,20000,3900,12,8457.2786,3.158376,theoretical; physical beta unknown
+47,20000,3900,9,8140.5518,2.411555,theoretical; physical beta unknown
+47,20000,3900,12,8140.5518,3.215406,theoretical; physical beta unknown
+48,20000,3900,9,7837.5492,2.453945,theoretical; physical beta unknown
+48,20000,3900,12,7837.5492,3.271927,theoretical; physical beta unknown
+49,20000,3900,9,7547.6021,2.495928,theoretical; physical beta unknown
+49,20000,3900,12,7547.6021,3.327904,theoretical; physical beta unknown
+50,20000,3900,9,7270.0773,2.537481,theoretical; physical beta unknown
+50,20000,3900,12,7270.0773,3.383308,theoretical; physical beta unknown
+51,20000,3900,9,7004.376,2.57858,theoretical; physical beta unknown
+51,20000,3900,12,7004.376,3.438107,theoretical; physical beta unknown
+52,20000,3900,9,6749.9309,2.619206,theoretical; physical beta unknown
+52,20000,3900,12,6749.9309,3.492275,theoretical; physical beta unknown
+53,20000,3900,9,6506.2051,2.65934,theoretical; physical beta unknown
+53,20000,3900,12,6506.2051,3.545786,theoretical; physical beta unknown
+54,20000,3900,9,6272.6899,2.698962,theoretical; physical beta unknown
+54,20000,3900,12,6272.6899,3.598616,theoretical; physical beta unknown
+55,20000,3900,9,6048.9031,2.738058,theoretical; physical beta unknown
+55,20000,3900,12,6048.9031,3.650745,theoretical; physical beta unknown
+56,20000,3900,9,5834.388,2.776613,theoretical; physical beta unknown
+56,20000,3900,12,5834.388,3.702151,theoretical; physical beta unknown
+57,20000,3900,9,5628.7114,2.814613,theoretical; physical beta unknown
+57,20000,3900,12,5628.7114,3.752817,theoretical; physical beta unknown
+58,20000,3900,9,5431.4626,2.852045,theoretical; physical beta unknown
+58,20000,3900,12,5431.4626,3.802727,theoretical; physical beta unknown
+59,20000,3900,9,5242.2519,2.8889,theoretical; physical beta unknown
+59,20000,3900,12,5242.2519,3.851867,theoretical; physical beta unknown
+60,20000,3900,9,5060.7096,2.925168,theoretical; physical beta unknown
+60,20000,3900,12,5060.7096,3.900224,theoretical; physical beta unknown
+61,20000,3900,9,4886.485,2.96084,theoretical; physical beta unknown
+61,20000,3900,12,4886.485,3.947787,theoretical; physical beta unknown
+62,20000,3900,9,4719.2449,2.995911,theoretical; physical beta unknown
+62,20000,3900,12,4719.2449,3.994548,theoretical; physical beta unknown
+63,20000,3900,9,4558.6731,3.030374,theoretical; physical beta unknown
+63,20000,3900,12,4558.6731,4.040499,theoretical; physical beta unknown
+64,20000,3900,9,4404.469,3.064225,theoretical; physical beta unknown
+64,20000,3900,12,4404.469,4.085633,theoretical; physical beta unknown
+65,20000,3900,9,4256.3474,3.097461,theoretical; physical beta unknown
+65,20000,3900,12,4256.3474,4.129948,theoretical; physical beta unknown
+66,20000,3900,9,4114.0369,3.130079,theoretical; physical beta unknown
+66,20000,3900,12,4114.0369,4.173438,theoretical; physical beta unknown
+67,20000,3900,9,3977.2797,3.162078,theoretical; physical beta unknown
+67,20000,3900,12,3977.2797,4.216104,theoretical; physical beta unknown
+68,20000,3900,9,3845.8307,3.193458,theoretical; physical beta unknown
+68,20000,3900,12,3845.8307,4.257944,theoretical; physical beta unknown
+69,20000,3900,9,3719.4567,3.224219,theoretical; physical beta unknown
+69,20000,3900,12,3719.4567,4.298959,theoretical; physical beta unknown
+70,20000,3900,9,3597.9359,3.254363,theoretical; physical beta unknown
+70,20000,3900,12,3597.9359,4.33915,theoretical; physical beta unknown
+71,20000,3900,9,3481.0574,3.283892,theoretical; physical beta unknown
+71,20000,3900,12,3481.0574,4.378523,theoretical; physical beta unknown
+72,20000,3900,9,3368.6201,3.312809,theoretical; physical beta unknown
+72,20000,3900,12,3368.6201,4.417079,theoretical; physical beta unknown
+73,20000,3900,9,3260.4331,3.341118,theoretical; physical beta unknown
+73,20000,3900,12,3260.4331,4.454824,theoretical; physical beta unknown
+74,20000,3900,9,3156.3141,3.368823,theoretical; physical beta unknown
+74,20000,3900,12,3156.3141,4.491764,theoretical; physical beta unknown
+75,20000,3900,9,3056.0898,3.395929,theoretical; physical beta unknown
+75,20000,3900,12,3056.0898,4.527906,theoretical; physical beta unknown
+76,20000,3900,9,2959.595,3.422442,theoretical; physical beta unknown
+76,20000,3900,12,2959.595,4.563256,theoretical; physical beta unknown
+77,20000,3900,9,2866.6722,3.448368,theoretical; physical beta unknown
+77,20000,3900,12,2866.6722,4.597824,theoretical; physical beta unknown
+78,20000,3900,9,2777.1715,3.473713,theoretical; physical beta unknown
+78,20000,3900,12,2777.1715,4.631617,theoretical; physical beta unknown
+79,20000,3900,9,2690.9499,3.498484,theoretical; physical beta unknown
+79,20000,3900,12,2690.9499,4.664646,theoretical; physical beta unknown
+80,20000,3900,9,2607.8709,3.522689,theoretical; physical beta unknown
+80,20000,3900,12,2607.8709,4.696919,theoretical; physical beta unknown
+81,20000,3900,9,2527.8044,3.546336,theoretical; physical beta unknown
+81,20000,3900,12,2527.8044,4.728448,theoretical; physical beta unknown
+82,20000,3900,9,2450.6265,3.569432,theoretical; physical beta unknown
+82,20000,3900,12,2450.6265,4.759242,theoretical; physical beta unknown
+83,20000,3900,9,2376.2186,3.591985,theoretical; physical beta unknown
+83,20000,3900,12,2376.2186,4.789313,theoretical; physical beta unknown
+84,20000,3900,9,2304.4679,3.614005,theoretical; physical beta unknown
+84,20000,3900,12,2304.4679,4.818673,theoretical; physical beta unknown
+85,20000,3900,9,2235.2663,3.635499,theoretical; physical beta unknown
+85,20000,3900,12,2235.2663,4.847332,theoretical; physical beta unknown
+86,20000,3900,9,2168.511,3.656477,theoretical; physical beta unknown
+86,20000,3900,12,2168.511,4.875303,theoretical; physical beta unknown
+87,20000,3900,9,2104.1035,3.676949,theoretical; physical beta unknown
+87,20000,3900,12,2104.1035,4.902598,theoretical; physical beta unknown
+88,20000,3900,9,2041.95,3.696922,theoretical; physical beta unknown
+88,20000,3900,12,2041.95,4.92923,theoretical; physical beta unknown
+89,20000,3900,9,1981.9606,3.716407,theoretical; physical beta unknown
+89,20000,3900,12,1981.9606,4.95521,theoretical; physical beta unknown
+90,20000,3900,9,1924.0495,3.735413,theoretical; physical beta unknown
+90,20000,3900,12,1924.0495,4.98055,theoretical; physical beta unknown
+91,20000,3900,9,1868.1348,3.753949,theoretical; physical beta unknown
+91,20000,3900,12,1868.1348,5.005265,theoretical; physical beta unknown
+92,20000,3900,9,1814.138,3.772024,theoretical; physical beta unknown
+92,20000,3900,12,1814.138,5.029366,theoretical; physical beta unknown
+93,20000,3900,9,1761.9842,3.789649,theoretical; physical beta unknown
+93,20000,3900,12,1761.9842,5.052865,theoretical; physical beta unknown
+94,20000,3900,9,1711.6017,3.806832,theoretical; physical beta unknown
+94,20000,3900,12,1711.6017,5.075776,theoretical; physical beta unknown
+95,20000,3900,9,1662.9219,3.823583,theoretical; physical beta unknown
+95,20000,3900,12,1662.9219,5.098111,theoretical; physical beta unknown
+96,20000,3900,9,1615.8792,3.839911,theoretical; physical beta unknown
+96,20000,3900,12,1615.8792,5.119882,theoretical; physical beta unknown
+97,20000,3900,9,1570.4108,3.855826,theoretical; physical beta unknown
+97,20000,3900,12,1570.4108,5.141102,theoretical; physical beta unknown
+98,20000,3900,9,1526.4566,3.871337,theoretical; physical beta unknown
+98,20000,3900,12,1526.4566,5.161783,theoretical; physical beta unknown
+99,20000,3900,9,1483.9589,3.886453,theoretical; physical beta unknown
+99,20000,3900,12,1483.9589,5.181938,theoretical; physical beta unknown
+100,20000,3900,9,1442.8628,3.901184,theoretical; physical beta unknown
+100,20000,3900,12,1442.8628,5.201578,theoretical; physical beta unknown
