@@ -42,3 +42,5 @@ table{width:100%;border-collapse:collapse;font-size:.87rem}th,td{text-align:left
 .figure a:hover img{filter:brightness(.98)}
 @media(max-width:850px){.flow{grid-template-columns:1fr 1fr}.pcb-grid.two img{height:230px}}
 @media(max-width:560px){.hero h1{font-size:2.6rem}.pcb-grid.two,.scope-grid,.flow{grid-template-columns:1fr}.pcb-grid.two img{height:auto;max-height:340px}.scope-grid .figure img{max-height:520px}.sensor-flow{display:flex}.scope-summary strong{font-size:1.15rem}}
+
+.sim-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}.sim-grid .figure img{width:100%;background:var(--bg);object-fit:contain}.sim-grid figcaption strong,.sim-grid figcaption span{display:block}.sim-grid figcaption strong{color:var(--ink);font-size:.95rem;margin-bottom:4px}@media(max-width:560px){.sim-grid{grid-template-columns:1fr}}

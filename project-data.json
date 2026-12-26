@@ -226,8 +226,8 @@
         "en": "PIC18 Speed Measurement System"
       },
       "description": {
-        "tr": "İki sensörle hız ölçümü, OLED gösterimi ve limit uyarısı; PCB tasarımı ve breadboard üzerinde deneysel doğrulama.",
-        "en": "Dual-sensor speed measurement, OLED display and limit warning; PCB design and experimental breadboard validation."
+        "tr": "İki sensörle hız ölçümü, OLED gösterimi ve limit uyarısı; PCB tasarımı, breadboard deneyleri ve Proteus fonksiyon testleri.",
+        "en": "Dual-sensor speed measurement, OLED display and limit warning; PCB design, breadboard experiments and Proteus functional tests."
       },
       "page_title": {
         "tr": "PIC18F45K22 Tabanlı Hız Ölçüm Sistemi",

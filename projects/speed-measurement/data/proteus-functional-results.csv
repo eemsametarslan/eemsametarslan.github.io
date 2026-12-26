@@ -1,0 +1,11 @@
+﻿test,kosul,gozlenen,sonuc,evidence_asset
+limit_asimi,"2.7 km/sa, limit 2",LIMIT ASILDI; kare dalga,PASS,sim-over-limit.webp
+limit_artirma,"2.7 km/sa, limit 2 -> 3",LIMIT ICINDE; flaşör kesildi,PASS,sim-limit-increase.webp
+reset,Reset / sensörler pasif,HIZ: --; LIMIT: 5; ARAC BEKLENIYOR,PASS,sim-reset.webp
+ters_yon,Sensör 2 önce,TERS YON; flaşör kapalı,PASS,sim-reverse.webp
+zaman_asimi,İkinci sensör tetiklenmedi,ZAMAN ASIMI; flaşör kapalı,PASS,sim-timeout.webp
+sensor_bloke,Sensörler 0 konumunda,SENSOR BLOKE; flaşör kapalı,PASS,sim-blocked.webp
+flașor,"Limit aşımı; 100 ms/div, 2 V/div",yaklaşık 2 Hz / 500 ms / %50 / 5 Vpp,PASS_APPROX,sim-over-limit.webp
+hassas_hiz,Kontrollü zaman farkı,Yapılmadı,NOT_TESTED,
+fiziksel_v11,Donanım kalibrasyonu,Planlandı,NOT_TESTED,
+ek_guvenlik,"WDT/BOR, I2C kesinti, kısa darbe, buton sınırları",Proteus ekran kanıtı yok,NOT_TESTED,

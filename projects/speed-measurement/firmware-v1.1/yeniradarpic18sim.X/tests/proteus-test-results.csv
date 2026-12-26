@@ -1,0 +1,22 @@
+test,expected_delta_ms,expected_speed_kmh,expected_status,observed_delta_ms,observed_speed_kmh,observed_status,observed_period_ms,result,evidence
+under_limit,60,3.0,RC2 LOW,,,,,PENDING,
+near_under,45,4.0,RC2 LOW,,,,,PENDING,
+threshold,36,5.0,ideal RC2 LOW,,,,,PENDING,
+over_limit,30,6.0,2 Hz,,,,,PENDING,
+high_speed,18,10.0,2 Hz,,,,,PENDING,
+reverse,,,REVERSE RC2 LOW,,,TERS YON; RC2 LOW,,PASS_MANUAL,../../../assets/sim-reverse.webp
+simultaneous,,,INVALID DIRECTION RC2 LOW,,,,,PENDING,
+short_pulse,,,INVALID OR IGNORED RC2 LOW,,,,,PENDING,
+timeout,,,TIMEOUT RC2 LOW,,,ZAMAN ASIMI; RC2 LOW,,PASS_MANUAL,../../../assets/sim-timeout.webp
+blocked,,,BLOCKED RECOVERY,,,SENSOR BLOKE; recovery not observed,,PARTIAL,../../../assets/sim-blocked.webp
+oled_disconnect,18,10.0,2 Hz and later OLED recovery,,,,,PENDING,
+alarm_clear,60,3.0,RC2 LOW after second result,,,,,PENDING,
+wdt,,,RESET IF SUPPORTED,,,,,PENDING,
+bor,,,RESET IF SUPPORTED,,,,,PENDING,
+button_plus,,,LIMIT 6,,,,,PENDING,
+button_minus,,,LIMIT 5,,,,,PENDING,
+button_hold,,,ONE INCREMENT,,,,,PENDING,
+button_both,,,UNCHANGED,,,,,PENDING,
+button_bounds,,,1 TO 30 KMH,,,,,PENDING,
+button_alarm,,,ALARM REEVALUATED,,2.7,2.7 km/h; threshold 2 -> 3; RC2 flasher stopped,,PASS_MANUAL,../../../assets/sim-limit-increase.webp
+reset_default,,,LIMIT 5,,,LIMIT 5; ARAC BEKLENIYOR,,PASS_MANUAL,../../../assets/sim-reset.webp

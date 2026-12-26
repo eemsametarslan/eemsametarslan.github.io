@@ -1,0 +1,18 @@
+PASS: 60 ms / 3.0 km/h, alarm OFF
+PASS: 36 ms / 5.0 km/h exact, alarm OFF
+PASS: just above 5 km/h, alarm ON despite displayed 5.0
+PASS: 18 ms / 10.0 km/h, alarm ON
+PASS: flasher 2 cycles, 250 ticks ON / 250 ticks OFF
+PASS: reverse/simultaneous edges rejected
+PASS: short sensor pulses rejected
+PASS: interval below 1 ms rejected
+PASS: missing second sensor -> timeout
+PASS: stuck sensor clears alarm and rearms after 30 ms clear
+PASS: 32-bit Timer1 tick wrap
+PASS: later valid under-limit result clears old alarm
+PASS: invalid calculation bounds
+PASS: button debounce, single step per press and release
+PASS: simultaneous buttons ignored; limits bounded at 1 and 30
+PASS: limit adjustment re-evaluates latest valid measurement
+PASS: held-at-start button ignored; reset restores default
+All 17 test groups passed (portable logic only; not a PIC/Proteus test).
