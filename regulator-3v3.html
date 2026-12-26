@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Samet Arslan – TPS54308 ve GD30LD1117 tabanlı çift çıkışlı 5 V / 3,3 V regülatör kartı. PCB, LTspice ve teknik veri sayfası.">
+<title>5 V / 3,3 V Regülatör Kartı | Samet Arslan</title>
+<link rel="stylesheet" href="dual-regulator/style.css">
+<script src="dual-regulator/data/chart-data.js" defer></script><script src="dual-regulator/app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="wrap topinner">
+<a class="back" href="../index.html#projects"><span aria-hidden="true">←</span> <span data-en="Portfolio">Portföy</span></a>
+<a href="#top" class="brand">Samet Arslan <span> / </span><span data-en="Power electronics">Güç elektroniği</span></a>
+<div class="controls"><button id="language" type="button" aria-label="Change language">EN</button><button id="theme" type="button" aria-label="Toggle theme">◐</button></div>
+</div></header>
+<main class="wrap" id="top">
+<section class="hero reveal">
+<div class="hero-text">
+<div class="kicker" data-en="Design & simulation · December 2026">Tasarım ve simülasyon · Aralık 2026</div>
+<h1 data-en="5 V / 3.3 V<br>Power module">5 V / 3,3 V<br>Güç modülü</h1>
+<p class="lead" data-en="A compact dual-rail board for low-power electronics, built around a synchronous buck and a post-regulating LDO.">Düşük güçlü elektronik sistemler için senkron buck ve ardından LDO kullanılan kompakt, çift çıkışlı güç kartı.</p>
+<div class="actions"><a class="button primary" href="dual-regulator/docs/5V-3V3_REG_Datasheet_Rev_0.1.pdf" target="_blank" rel="noopener" data-en="Open datasheet ↗">Datasheet'i aç ↗</a><a class="button" href="#performance" data-en="Simulation results ↓">Simülasyon sonuçları ↓</a></div>
+</div>
+<figure class="hero-visual"><img src="dual-regulator/assets/pcb-perspective.webp" alt="PCB 3D perspective"><figcaption data-en="EasyEDA 3D render · not a physical prototype">EasyEDA 3D görünümü · Fiziksel prototip değil</figcaption></figure>
+</section>
+<div class="metrics reveal">
+<div><span data-en="Input / test point">Giriş / test noktası</span><strong>16 <small>V</small></strong></div>
+<div><span data-en="5 V load target">5 V yük hedefi</span><strong>1 <small>A</small></strong></div>
+<div><span data-en="3.3 V load target">3,3 V yük hedefi</span><strong>200 <small>mA</small></strong></div>
+<div><span data-en="PCB dimensions">PCB ölçüleri</span><strong>32,13 × 27,56 <small>mm</small></strong></div>
+</div>
+<nav class="section-nav" aria-label="Project sections"><a href="#architecture" data-en="Architecture">Mimari</a><a href="#pcb" data-en="PCB design">PCB tasarımı</a><a href="#performance" data-en="Simulation">Simülasyon</a><a href="#validation" data-en="Validation">Doğrulama</a><a href="#files" data-en="Files">Dosyalar</a></nav>
+<section id="architecture" class="section reveal">
+<div class="section-head"><h2 data-en="Circuit architecture">Devre mimarisi</h2><p data-en="5 V is also the LDO input; both outputs share a common ground.">5 V hattı aynı zamanda LDO girişidir; çıkışlar ortak GND kullanır.</p></div>
+<div class="architecture"><div><small data-en="Input">Giriş</small><b>16 V</b><span data-en="Nominal">Nominal</span></div><i aria-hidden="true">→</i><div class="stage"><small>U1 · BUCK</small><b>TPS54308</b><span>5 V OUT</span></div><i aria-hidden="true">→</i><div class="stage"><small>U2 · LDO</small><b>GD30LD1117</b><span>3.3 V OUT</span></div></div>
+<div class="split"><figure class="figure"><a href="dual-regulator/design/Schematic_5V-3.3V-REG_2026-12-26.svg" target="_blank" rel="noopener"><img class="schematic" src="dual-regulator/assets/schematic-view.svg" alt="EasyEDA schematic"></a><figcaption data-en="Latest schematic · C1 = 10 µF. Click to open full source SVG.">Son şematik · C1 = 10 µF. Tam SVG için tıkla.</figcaption></figure>
+<div class="panel"><h3 data-en="Design parameters">Tasarım değerleri</h3><dl class="kv"><div><dt data-en="Switching frequency (typ.)">Anahtarlama frekansı (tip.)</dt><dd>350 kHz</dd></div><div><dt>L1</dt><dd>22 µH</dd></div><div><dt>C3–C5</dt><dd>66 µF</dd></div><div><dt>R1 / R2</dt><dd>100 kΩ / 13,7 kΩ</dd></div><div><dt>C7</dt><dd>22 µF</dd></div><div><dt>VFB (typ.)</dt><dd>0,596 V</dd></div></dl><p class="formula">VOUT ≈ 0,596 × (1 + 100/13,7) = 4,946 V</p></div></div>
+</section>
+<section id="pcb" class="section reveal">
+<div class="section-head"><h2 data-en="PCB design">PCB tasarımı</h2><p data-en="SMD components, through-hole headers and copper ground pour.">SMD bileşenler, delikli pin başlıkları ve GND bakır dolgusu.</p></div>
+<div class="pcb-grid">
+<figure class="figure"><a href="dual-regulator/assets/pcb-top.webp" target="_blank"><img src="dual-regulator/assets/pcb-top.webp" alt="PCB 3D top view"></a><figcaption data-en="3D top view">3D üst görünüm</figcaption></figure>
+<figure class="figure"><a href="dual-regulator/assets/pcb-layout.webp" target="_blank"><img src="dual-regulator/assets/pcb-layout.webp" alt="PCB top copper layout"></a><figcaption data-en="Top copper layout">Üst bakır yerleşimi</figcaption></figure>
+<figure class="figure"><a href="dual-regulator/assets/pcb-dimensions.webp" target="_blank"><img src="dual-regulator/assets/pcb-dimensions.webp" alt="Measured board dimensions"></a><figcaption data-en="Dimensions from PCB editor">PCB editöründeki ölçüler</figcaption></figure>
+</div>
+<div class="split two-panel"><div class="panel"><h3 data-en="Connector pinout">Konnektör pinleri</h3><table><thead><tr><th>Pin</th><th data-en="Signal">Sinyal</th></tr></thead><tbody><tr><td>J1.1</td><td>VIN</td></tr><tr><td>J1.2</td><td>GND</td></tr><tr><td>H1.1</td><td>5VOUT</td></tr><tr><td>H1.2</td><td>3V3OUT</td></tr><tr><td>H1.3</td><td>GND</td></tr></tbody></table></div>
+<div class="panel"><h3 data-en="Design rule check">Tasarım kuralları kontrolü</h3><div class="drc-metrics"><div><b>14</b><span data-en="Components">Bileşen</span></div><div><b>8/8</b><span data-en="Nets">Ağ</span></div><div><b>0</b><span data-en="DRC errors">DRC hatası</span></div></div><img class="drc" src="dual-regulator/assets/drc.webp" alt="DRC result 0 errors"><p class="muted" data-en="The editor screenshot documents DRC results; it does not verify circuit function.">Editör ekranı DRC sonucunu kanıtlar; devrenin işlevsel doğrulaması değildir.</p></div></div>
+</section>
+<section id="performance" class="section reveal">
+<div class="section-head"><h2 data-en="Simulation results">Simülasyon sonuçları</h2><p data-en="16 V input · 5 Ω and 16.5 Ω concurrent loads · 20 ms transient · 15–20 ms measurement window.">16 V giriş · 5 Ω ve 16,5 Ω eş zamanlı yükler · 20 ms transient · 15–20 ms ölçüm aralığı.</p></div>
+<div class="rail-grid"><article class="rail v5"><span>5 V <span data-en="rail">hattı</span></span><strong>4,9317 <small>V</small></strong><div><span>2,596 mVpp</span><span>986,34 mA</span></div></article><article class="rail v33"><span>3,3 V <span data-en="rail">hattı</span></span><strong>3,2992 <small>V</small></strong><div><span>108,24 µVpp</span><span>199,95 mA</span></div></article></div>
+<div class="chart-panel">
+<div class="chart-top"><div><h3 data-en="Interactive voltage traces">İnteraktif gerilim grafiği</h3><p id="chartnote" class="muted"></p></div><div class="zoom-controls"><button id="zoomout" class="small-button" aria-label="Zoom out">−</button><button id="zoomin" class="small-button" aria-label="Zoom in">+</button><button id="reset" class="small-button" data-en="Reset">Sıfırla</button></div></div>
+<div class="chart-toolbar"><div class="tabs" role="group" aria-label="Time range"><button data-mode="startup" class="active" data-en="Startup">Açılış</button><button data-mode="ringing" data-en="LDO transient">LDO geçişi</button><button data-mode="v5r" data-en="5 V ripple">5 V ripple</button><button data-mode="v33r" data-en="3.3 V ripple">3,3 V ripple</button></div><div id="legend"></div></div>
+<div class="chart-wrap"><canvas id="chart" tabindex="0" aria-label="Interactive voltage chart"></canvas><div id="tip" hidden></div></div>
+<div class="chart-bottom"><div id="readout"></div><span data-en="Scroll to zoom · drag to pan · +/- keys · reset">Tekerlekle yakınlaştır · sürükle · +/- tuşları · sıfırla</span></div>
+<noscript><img src="dual-regulator/assets/startup-chart.png" alt="Startup voltage graph"></noscript>
+</div>
+<div class="split two-panel"><div class="panel"><h3 data-en="LTspice measurements">LTspice ölçümleri</h3><table><thead><tr><th data-en="Parameter">Parametre</th><th>5 V</th><th>3,3 V</th></tr></thead><tbody><tr><td data-en="Average (V)">Ortalama (V)</td><td>4,931709</td><td>3,299186</td></tr><tr><td data-en="Error">Hata</td><td>−1,366%</td><td>−0,0247%</td></tr><tr><td>Ripple (mVpp)</td><td>2,5959</td><td>0,10824</td></tr><tr><td data-en="Maximum (V)">Maks. (V)</td><td>4,938706</td><td>3,319816</td></tr><tr><td data-en="Load (mA)">Yük (mA)</td><td>986,34</td><td>199,95</td></tr></tbody></table></div>
+<div class="panel"><h3 data-en="LDO dissipation estimate">LDO kayıp tahmini</h3><strong class="loss">0,326 <small>W</small></strong><p class="formula">(4,9317 − 3,2992) × 0,19995 ≈ 0,326 W</p><p data-en="Excludes LDO ground current and board thermal interactions. This is a calculated dissipation, not a measured temperature.">LDO toprak akımı ve PCB termal etkileşimleri dahil değildir. Hesaplanan kayıp, ölçülmüş sıcaklık değildir.</p></div></div>
+<details class="panel evidence"><summary data-en="Original LTspice screenshots">Orijinal LTspice ekran görüntüleri</summary><img src="dual-regulator/assets/ltspice-waveforms.png" alt="Original LTspice plot and schematic"><img src="dual-regulator/assets/measurements.png" alt="Original LTspice measurements"></details>
+</section>
+<section id="validation" class="section reveal">
+<div class="section-head"><h2 data-en="Validation & limitations">Doğrulama ve sınırlar</h2><p data-en="Preliminary design; physical validation has not yet been performed.">Ön tasarım; henüz fiziksel doğrulama yapılmamıştır.</p></div>
+<div class="validation-grid"><div class="panel"><h3 data-en="Completed">Tamamlananlar</h3><ul class="status-list"><li data-en="Schematic and PCB layout">Şematik ve PCB yerleşimi</li><li data-en="DRC screenshot: 0 errors">DRC ekranı: 0 hata</li><li data-en="Concurrent-load transient simulation">Eş zamanlı yük simülasyonu</li><li data-en="Startup and steady-state ripple analysis">Açılış ve kararlı durum ripple analizi</li></ul></div><div class="panel"><h3 data-en="Before manufacturing">Üretim öncesi</h3><ul class="status-list pending"><li data-en="Synchronize schematic, PCB and BOM (C1).">Şematik, PCB ve BOM'u eşleştir (C1).</li><li data-en="Inspect Gerber outline and tiny extension.">Gerber konturunu ve küçük uzantıyı kontrol et.</li><li data-en="Validate inductor DCR, LDO stability and actual ESR.">Bobin DCR, LDO kararlılığı ve gerçek ESR'yi doğrula.</li><li data-en="Measure efficiency, temperature, ripple and load transient.">Verim, sıcaklık, ripple ve yük geçişini ölç.</li></ul></div></div>
+<div class="note"><h3 data-en="Model and revision notes">Model ve revizyon notları</h3><p data-en="C1 is 10 µF in the latest schematic/BOM, but 4.7 µF in the PCB source and LTspice simulation. The values have not been silently synchronized. The simulation uses LT1117-3.3 as an approximation for GD30LD1117BWTR-I33. L1 Rser = 1 mΩ and C7 Rser = 0.5 Ω are model assumptions. Gear can introduce numerical damping. The Gerber main rectangle is ~32.13 × 27.52 mm, with a small ~0.13 mm outward segment to review. The voltage export has no input current; efficiency is unverified.">Son şematik/BOM'da C1 10 µF, PCB kaynağı ve LTspice simülasyonunda 4,7 µF. Değerler değiştirilmeden korunmuştur. Simülasyonda GD30LD1117BWTR-I33 yerine yaklaşık model olarak LT1117-3.3 kullanılmıştır. L1 Rser = 1 mΩ ve C7 Rser = 0,5 Ω model varsayımlarıdır. Gear sayısal sönümleme oluşturabilir. Gerber ana dikdörtgeni ~32,13 × 27,52 mm; yaklaşık 0,13 mm dışa uzanan kısa çizgi incelenmelidir. Gerilim dışa aktarımında giriş akımı yoktur; verim doğrulanmamıştır.</p></div>
+</section>
+<section id="files" class="section reveal"><div class="section-head"><h2 data-en="Technical files">Teknik dosyalar</h2><p data-en="Documentation, source files and simulation data are available here.">Dokümantasyon, kaynak dosyaları ve simülasyon verileri.</p></div>
+<div class="downloads">
+<a href="dual-regulator/docs/5V-3V3_REG_Datasheet_Rev_0.1.pdf" target="_blank"><span><b data-en="Preliminary datasheet">Ön datasheet</b><small>PDF · Rev 0.1</small></span><i>↗</i></a>
+<a href="dual-regulator/design/Gerber_5V-3.3V-REG_PCB_5V-3.3V-REG_2026-12-26.zip" download><span><b>Gerber</b><small>ZIP · <span data-en="Before fabrication: review outline">Üretim öncesi kontur kontrolü</span></small></span><i>↓</i></a>
+<a href="dual-regulator/design/BOM_5V-3.3V-REG_2026-12-26.csv" download><span><b data-en="Component list">Malzeme listesi</b><small>CSV · EasyEDA</small></span><i>↓</i></a>
+<a href="dual-regulator/design/SCH_5V-3.3V-REG_2026-12-26.json" download><span><b data-en="Schematic source">Şematik kaynağı</b><small>JSON · EasyEDA</small></span><i>↓</i></a>
+<a href="dual-regulator/design/PCB_PCB_5V-3.3V-REG_2026-12-26.json" download><span><b data-en="PCB source">PCB kaynağı</b><small>JSON · EasyEDA</small></span><i>↓</i></a>
+<a href="dual-regulator/design/PCB_PCB_5V-3.3V-REG_2026-12-26.svg" download><span><b data-en="PCB vector drawing">PCB vektör çizimi</b><small>SVG</small></span><i>↓</i></a>
+<a href="dual-regulator/simulation/dual-regulator.asc" download><span><b>LTspice</b><small>ASC · TPS54308 <span data-en="model required">modeli gerekli</span></small></span><i>↓</i></a>
+<a href="dual-regulator/data/simulation-results.csv" download><span><b data-en="Measurement results">Ölçüm sonuçları</b><small>CSV · .meas</small></span><i>↓</i></a>
+<a href="dual-regulator/data/startup-resampled.csv" download><span><b data-en="Startup trace">Açılış verisi</b><small>CSV · 10 µs</small></span><i>↓</i></a>
+<a href="dual-regulator/data/steady-detail.csv" download><span><b data-en="Steady-state trace">Kararlı durum verisi</b><small>CSV · 19,95–20 ms</small></span><i>↓</i></a>
+<a href="dual-regulator/data/startup-detail.csv" download><span><b data-en="LDO startup detail">LDO geçiş detayı</b><small>CSV · 4,446–4,470 ms</small></span><i>↓</i></a>
+<a href="dual-regulator/data/raw-analysis.json" download><span><b data-en="Raw data analysis">Ham veri analizi</b><small>JSON · 11.230.935 <span data-en="samples">örnek</span></small></span><i>↓</i></a>
+</div><p class="muted refs"><a href="https://www.ti.com/lit/ds/symlink/tps54308.pdf" target="_blank" rel="noopener">TPS54308 datasheet ↗</a> · <a href="https://www.analog.com/media/en/technical-documentation/data-sheets/1117fd.pdf" target="_blank" rel="noopener">LT1117 datasheet ↗</a></p></section>
+</main><footer><div class="wrap footer-inner"><span>Samet Arslan · 2026</span><a href="../index.html#projects" data-en="Back to portfolio ↑">Portföye dön ↑</a></div></footer>
+</body></html>

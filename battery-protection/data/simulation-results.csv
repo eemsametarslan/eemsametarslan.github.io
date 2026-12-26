@@ -1,0 +1,17 @@
+﻿Test,Measurement,Value,Unit,Window / Definition
+normal,vout_avg,16.5009880066,V,15–20 ms
+normal,vdrop,0.097734451294,V,15–20 ms; VIN−VOUT
+normal,mos_drop,0.0725746154784,V,15–20 ms
+normal,iload,2.0123155117,A,15–20 ms
+normal,ipeak,59.5833892822,A,0–20 ms
+normal,vgs_min,-11.9389858246,V,0–20 ms
+normal,inrush_i2t,0.126135410829,A²s,0–1 ms
+reverse,vout_avg,-1.17249417976e-06,V,15–20 ms
+reverse,reverse_vout_max,0.0524065569043,V,0–20 ms; abs(VOUT)
+reverse,reverse_iin,1.10291442254e-08,A,15–20 ms; abs(I(V1))
+reverse,vgs_min,-1.20526169986,V,0–20 ms
+surge,vin_max,22.8185367584,V,5–6.1 ms
+surge,vout_max,22.4701271057,V,5–6.1 ms
+surge,tvs_ipeak,4.43944501877,A,5–6.1 ms
+surge,tvs_pmax,99.7548938505,W,5–6.1 ms
+surge,tvs_energy,0.0801359070842,J,5–6.1 ms
