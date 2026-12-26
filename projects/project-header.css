@@ -1,0 +1,109 @@
+/* Shared detail-page header, using the approved 5V-REG visual language.
+   Existing project-specific CSS and JavaScript are left unchanged. */
+:root {
+  --project-top-paper: #f5f6f8;
+  --project-top-white: #fff;
+  --project-top-ink: #1c2633;
+  --project-top-muted: #5a6575;
+  --project-top-border: #dce2ea;
+  --project-top-soft: #e9eff8;
+}
+:root[data-theme="dark"] {
+  --project-top-paper: #101721;
+  --project-top-white: #172130;
+  --project-top-ink: #e9edf3;
+  --project-top-muted: #a6b4c6;
+  --project-top-border: #344254;
+  --project-top-soft: #24354d;
+}
+.project-top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid var(--project-top-border);
+  background: var(--project-top-paper);
+  background: color-mix(in srgb, var(--project-top-paper) 92%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.project-top-inner {
+  box-sizing: border-box;
+  max-width: 1180px;
+  height: 66px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 15px;
+}
+.project-back {
+  justify-self: start;
+  color: var(--project-top-ink);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 620;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.project-back:hover { text-decoration: underline; text-underline-offset: 4px; }
+.project-back svg { width: 19px; height: 19px; flex: 0 0 19px; }
+.project-top-id {
+  justify-self: center;
+  color: var(--project-top-muted);
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font: 600 13px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .1em;
+  white-space: nowrap;
+}
+.project-top-id span {
+  flex: 0 0 1px;
+  height: 15px;
+  background: var(--project-top-border);
+}
+.project-top-tools { justify-self: end; display: flex; gap: 7px; }
+.project-top-tool {
+  box-sizing: border-box;
+  height: 36px;
+  min-width: 39px;
+  padding: 0 9px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--project-top-border);
+  border-radius: 8px;
+  background: var(--project-top-white);
+  color: var(--project-top-ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.project-top-tool:hover { background: var(--project-top-soft); }
+/* Existing page scripts update #theme text; the visual icon follows the root theme. */
+.project-top-tool#theme { font-size: 0; }
+.project-top-tool#theme::before {
+  content: "";
+  display: block;
+  width: 17px;
+  height: 17px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.7 14.2A8.9 8.9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.7 14.2A8.9 8.9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+:root[data-theme="dark"] .project-top-tool#theme::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M19.07 4.93l-1.42 1.42m-11.3 11.3-1.42 1.42'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M19.07 4.93l-1.42 1.42m-11.3 11.3-1.42 1.42'/%3E%3C/svg%3E");
+}
+/* Original 5V-REG uses the same compact breakpoint. */
+@media (max-width: 650px) {
+  .project-top-inner { height: 60px; padding: 0 17px; grid-template-columns: 1fr 1fr; }
+  .project-back { font-size: 13px; }
+  .project-top-id { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-top, .project-top-tool { transition: none; }
+}
