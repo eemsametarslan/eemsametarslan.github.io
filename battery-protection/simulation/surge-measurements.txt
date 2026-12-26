@@ -1,6 +1,0 @@
-LTspice screenshot transcription; not an original log.
-vin_max = 22.8185367584 V (5–6.1 ms)
-vout_max = 22.4701271057 V (5–6.1 ms)
-tvs_ipeak = 4.43944501877 A (5–6.1 ms)
-tvs_pmax = 99.7548938505 W (5–6.1 ms)
-tvs_energy = 0.0801359070842 J (5–6.1 ms)

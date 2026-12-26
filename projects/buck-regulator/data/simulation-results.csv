@@ -1,0 +1,17 @@
+parameter,value,unit,window,provenance
+output_avg_V,4.93159603761836,V,10-15 ms,RAW-derived
+output_min_V,4.930009365081787,V,10-15 ms,RAW-derived
+output_max_steady_V,4.932940483093262,V,10-15 ms,RAW-derived
+output_pp_V,0.0029311180114746094,Vpp,10-15 ms,RAW-derived
+iL_avg_A,0.9863632410553309,A,10-15 ms,RAW-derived
+iL_min_A,0.7412993907928467,A,10-15 ms,RAW-derived
+iL_max_A,1.2341246604919434,A,10-15 ms,RAW-derived
+iL_rms_A,0.9964742370458506,A,10-15 ms,RAW-derived
+pin_W,5.935153929555608,W,10-15 ms,RAW-derived
+pout_W,4.864128094401455,W,10-15 ms,RAW-derived
+efficiency_pct,81.95453988445509,%,10-15 ms,RAW-derived
+loss_W,1.0710258351541535,W,10-15 ms,RAW-derived
+inductor_Rser_loss_W,0.99296090509611,W,10-15 ms,RAW-derived
+switch_frequency_Hz_median,346396.9783082893,Hz,10-15 ms,RAW-derived
+output_max_all_V,4.9391584396362305,V,0-15 ms,RAW-derived
+startup_99pct_ms,5.029714720887032,ms,0-15 ms,RAW-derived; 99% of measured mean

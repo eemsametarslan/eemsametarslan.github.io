@@ -1,2 +1,0 @@
-Original exports: simulation/normal.txt, reverse.txt, surge.txt.
-Browser charts retain first/last and min/max samples for each signal in successive sample buckets. Time is seconds. Data order: time, VIN, VOUT, GATE, FUSED, current, VGS. Current = (VIN−FUSED)/0.0125 for normal/reverse (estimate from rounded exported voltages, not for nA leakage); current = −I(D2) for surge. Exact measurements are from LTspice .meas screenshots / normal log.
