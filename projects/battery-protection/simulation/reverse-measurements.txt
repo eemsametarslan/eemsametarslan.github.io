@@ -1,0 +1,5 @@
+LTspice screenshot transcription; not an original log.
+vout_avg = -1.17249417976e-06 V (15–20 ms)
+reverse_vout_max = 0.0524065569043 V (0–20 ms; abs(VOUT))
+reverse_iin = 1.10291442254e-08 A (15–20 ms; abs(I(V1)))
+vgs_min = -1.20526169986 V (0–20 ms)
