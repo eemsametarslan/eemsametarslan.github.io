@@ -15,4 +15,4 @@ Script mevcut ana sayfanın yalnızca proje bölümünü ve veri dosyasındaki p
 
 Proje görselleri ve SEO/favicon ayrı bir sonraki aşamada eklenecektir.
 
-Özel tasarımlı üç proje sayfası otomatik üretimden korunur. Yeni özel sayfalar için tools/update_projects.py içindeki CUSTOM eşlemesini güncelleyin.
+Özel tasarımlı dört proje sayfası otomatik üretimden korunur. Yeni özel sayfalar için tools/update_projects.py içindeki CUSTOM eşlemesini güncelleyin.

@@ -6,7 +6,7 @@ from html import escape
 import json, re
 
 ROOT = Path(__file__).resolve().parent.parent
-CUSTOM = {"regulator-5v": "projects/buck-regulator/index.html", "regulator-3v3": "projects/regulator-3v3.html", "batarya-koruma": "projects/batarya-koruma.html"}
+CUSTOM = {"regulator-5v": "projects/buck-regulator/index.html", "regulator-3v3": "projects/regulator-3v3.html", "batarya-koruma": "projects/batarya-koruma.html", "hiz-radari": "projects/hiz-radari.html"}
 data = json.loads((ROOT / "project-data.json").read_text(encoding="utf-8"))
 index_path = ROOT / "index.html"
 source = index_path.read_text(encoding="utf-8")

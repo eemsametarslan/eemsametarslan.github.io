@@ -1,0 +1,4 @@
+state,evidence,vpp_V,vmin_V,period_ms,frequency_Hz,duty_cycle_percent,notes
+Idle,scope-idle.webp,0.240,-0.080,,,,No stable periodic signal displayed
+Alarm,scope-active-1.webp,4.24,-0.080,499.9,2.00,approx. 50,Duty estimated visually; no waveform sample export
+Firmware target,main.c,,,500,2,50,250 ms on and 250 ms off

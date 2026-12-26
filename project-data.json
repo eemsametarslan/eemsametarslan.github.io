@@ -218,41 +218,27 @@
       "id": "hiz-radari",
       "group": "featured",
       "category": {
-        "tr": "Simülasyon",
-        "en": "Simulation"
+        "tr": "Gömülü sistemler",
+        "en": "Embedded systems"
       },
       "title": {
-        "tr": "Hız Radarı Simülasyonu",
-        "en": "Speed Radar Simulation"
+        "tr": "PIC18 Tabanlı Hız Ölçüm Sistemi",
+        "en": "PIC18 Speed Measurement System"
       },
       "description": {
-        "tr": "Radar tabanlı hız ölçüm prensiplerinin simülasyon ortamında incelenmesi.",
-        "en": "Study of radar-based speed measurement principles in a simulation environment."
+        "tr": "İki sensörle hız ölçümü, OLED gösterimi ve limit uyarısı; PCB tasarımı ve breadboard üzerinde deneysel doğrulama.",
+        "en": "Dual-sensor speed measurement, OLED display and limit warning; PCB design and experimental breadboard validation."
       },
       "page_title": {
-        "tr": "Hız Radarı Simülasyonu",
-        "en": "Speed Radar Simulation"
+        "tr": "PIC18F45K22 Tabanlı Hız Ölçüm Sistemi",
+        "en": "PIC18F45K22 Speed Measurement System"
       },
       "status": {
-        "tr": "Simülasyon",
-        "en": "Simulation",
-        "key": "simulation"
+        "tr": "Prototip",
+        "en": "Prototype",
+        "key": "prototype"
       },
-      "sections": [
-        {
-          "id": "documentation",
-          "title": {
-            "tr": "Teknik dokümantasyon",
-            "en": "Technical documentation"
-          },
-          "paragraphs": [
-            {
-              "tr": "Ayrıntılı tasarım, devre şemaları, hesaplamalar ve mevcut simülasyon veya test sonuçları burada belgelenecek.",
-              "en": "Detailed design, diagrams, calculations and available simulation or test results will be documented here."
-            }
-          ]
-        }
-      ]
+      "sections": []
     },
     {
       "id": "dijital-saat",

@@ -1,0 +1,111 @@
+#include <xc.h>
+#include <stdint.h>
+#include <stdio.h>
+#include "oled.h"
+
+#define OLED_ADRES 0x3C     // 7-bit I2C adresi
+
+// I2C: RC3 SCL (18), RC4 SDA (23), 100 kHz
+static uint8_t i2c_bekle(void)
+{
+    uint16_t n = 3000;
+    while (!PIR1bits.SSP1IF && !PIR2bits.BCL1IF && --n);
+    PIR1bits.SSP1IF = 0;
+    return n != 0 && !PIR2bits.BCL1IF;
+}
+
+static uint8_t i2c_yaz(uint8_t veri)
+{
+    SSP1BUF = veri;
+    return i2c_bekle() && !SSP1CON2bits.ACKSTAT;
+}
+
+static void oled_gonder(uint8_t kontrol, const uint8_t *veri, uint8_t n)
+{
+    PIR1bits.SSP1IF = 0;
+    PIR2bits.BCL1IF = 0;
+    SSP1CON2bits.SEN = 1;
+    if (i2c_bekle() && i2c_yaz(OLED_ADRES << 1) && i2c_yaz(kontrol)) {
+        while (n-- && i2c_yaz(*veri++));
+    }
+    if (!(SSP1CON2 & 0x1F)) {
+        SSP1CON2bits.PEN = 1;
+        (void)i2c_bekle();
+    }
+    SSP1CON1 = 0;                // Sonraki aktarima hazirla
+    SSP1CON2 = 0;
+    SSP1CON1 = 0x28;
+}
+
+// 5x7 OLED fontu: rakamlar ve buyuk harfler
+static const uint8_t font[36][5] = {
+ {0x3E,0x51,0x49,0x45,0x3E}, {0,0x42,0x7F,0x40,0},
+ {0x42,0x61,0x51,0x49,0x46}, {0x21,0x41,0x45,0x4B,0x31},
+ {0x18,0x14,0x12,0x7F,0x10}, {0x27,0x45,0x45,0x45,0x39},
+ {0x3C,0x4A,0x49,0x49,0x30}, {1,0x71,9,5,3},
+ {0x36,0x49,0x49,0x49,0x36}, {6,0x49,0x49,0x29,0x1E},
+ {0x7E,0x11,0x11,0x11,0x7E}, {0x7F,0x49,0x49,0x49,0x36},
+ {0x3E,0x41,0x41,0x41,0x22}, {0x7F,0x41,0x41,0x22,0x1C},
+ {0x7F,0x49,0x49,0x49,0x41}, {0x7F,9,9,9,1},
+ {0x3E,0x41,0x49,0x49,0x7A}, {0x7F,8,8,8,0x7F},
+ {0,0x41,0x7F,0x41,0}, {0x20,0x40,0x41,0x3F,1},
+ {0x7F,8,0x14,0x22,0x41}, {0x7F,0x40,0x40,0x40,0x40},
+ {0x7F,2,0x0C,2,0x7F}, {0x7F,4,8,0x10,0x7F},
+ {0x3E,0x41,0x41,0x41,0x3E}, {0x7F,9,9,9,6},
+ {0x3E,0x41,0x51,0x21,0x5E}, {0x7F,9,0x19,0x29,0x46},
+ {0x46,0x49,0x49,0x49,0x31}, {1,1,0x7F,1,1},
+ {0x3F,0x40,0x40,0x40,0x3F}, {0x1F,0x20,0x40,0x20,0x1F},
+ {0x3F,0x40,0x38,0x40,0x3F}, {0x63,0x14,8,0x14,0x63},
+ {7,8,0x70,8,7}, {0x61,0x51,0x49,0x45,0x43}
+};
+
+static uint8_t karakter(char c, uint8_t sutun)
+{
+    if (c >= '0' && c <= '9') return font[c-'0'][sutun];
+    if (c >= 'A' && c <= 'Z') return font[c-'A'+10][sutun];
+    if (c == ':') return sutun == 2 ? 0x36 : 0;
+    if (c == '.') return sutun == 2 ? 0x60 : 0;
+    if (c == '-') return 8;
+    if (c == '/') return (uint8_t)(0x20U >> sutun);
+    return 0;
+}
+
+void oled_satir(uint8_t sayfa, const char *yazi)
+{
+    uint8_t konum[] = {0xB0 | sayfa, 0, 0x10};
+    uint8_t veri[128] = {0}, i, j;
+    for (i = 0; i < 21 && *yazi; i++, yazi++) {
+        for (j = 0; j < 5; j++) veri[i*6+j] = karakter(*yazi, j);
+    }
+    oled_gonder(0, konum, 3);
+    oled_gonder(0x40, veri, 128);
+}
+
+void oled_baslat(void)
+{
+    const uint8_t ayar[] = {0xAE,0xD5,0x80,0xA8,0x3F,0xD3,0,
+        0x40,0x8D,0x14,0x20,2,0xA1,0xC8,0xDA,0x12,
+        0x81,0x7F,0xD9,0xF1,0xDB,0x40,0xA4,0xA6,0x2E};
+    const uint8_t ac[] = {0xAF};
+    uint8_t i;
+    SSP1CON1 = 0;
+    SSP1CON2 = 0;
+    TRISCbits.TRISC3 = TRISCbits.TRISC4 = 1;
+    SSP1STAT = 0x80;
+    SSP1ADD = 19;       // 8 MHz, 100 kHz I2C
+    SSP1CON1 = 0x28;    // MSSP1 master
+    oled_gonder(0, ayar, sizeof(ayar));
+    for (i = 0; i < 8; i++) oled_satir(i, "");
+    oled_gonder(0, ac, 1);
+}
+
+void oled_hiz_limit(uint32_t hiz10, uint8_t limit, uint8_t gecerli)
+{
+    char yazi[24];
+    if (gecerli)
+        sprintf(yazi, "HIZ: %lu.%lu KM/H", hiz10/10UL, hiz10%10UL);
+    else sprintf(yazi, "HIZ: -- KM/H");
+    oled_satir(0, yazi);
+    sprintf(yazi, "LIMIT: %u KM/H", (unsigned int)limit);
+    oled_satir(2, yazi);
+}
